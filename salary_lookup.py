@@ -17,6 +17,7 @@ Usage:
     python salary_lookup.py --list-all
 """
 
+import utils.session
 import json
 import sys
 import re
@@ -24,6 +25,7 @@ import argparse
 import unicodedata
 from pathlib import Path
 
+import utils.transport
 DATA_FILE = Path(__file__).parent / "salary_data.json"
 
 # Common Danish <-> anglicized spelling variants
